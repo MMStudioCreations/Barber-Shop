@@ -18,7 +18,7 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "twilio": "^5.3.3",
-    "resend": "^3.2.0"
+    "resend": "^6.51.2"
   },
   "devDependencies": {
     "@types/node": "^22.13.13",
